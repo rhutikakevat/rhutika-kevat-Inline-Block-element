@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CSS 3</title>
+    <link href="styles.css" rel="stylesheet" />
+  </head>
+
+  <body class="content">
+    <!-- Block Elements -->
+    <!--they take a entire line, comming in new line -->
+    <!-- They stack vertically -->
+    <!-- div tag, p tag, all heading tags h1 to h6, symentic tags like footer -->
+
+    <div>This is div 1</div>
+
+    <div>This is div 2 <span style="color: red">This is span 1.</span></div>
+    <!-- Benefit of Inline: We use span tag for style one that line and display in same line -->
+
+    <p>This is <strong>paragraph.</strong></p>
+    <!-- Here strong tag is inline tag, bcz if it is block then content goes in next line -->
+
+    <h1>This is a heading</h1>
+    <footer>This is footer</footer>
+
+    <!-- Inline element -->
+    <!-- Inline element is take as much length is neccessary -->
+    <!-- They don't take entire line, they are one beside the other -->
+    <!-- They stack horizontally -->
+    <!-- anchor tag, strong tag, em tag(emphasis) -->
+
+    <span>This is a span one.</span>
+    <span>This is a span two.</span>
+
+    <a href="/">This is link</a>
+
+    <!-- Inline property: They behave like inline element but we can add width & height -->
+
+    <span style="width: 300px">This is span 3.</span>
+    <span style="height: 300px">This is span 4.</span>
+
+    <!-- Inline - Block Elements -->
+
+    <div style="display: inline-block; height: 200px; border: 2px solid red">
+      This is displaying inline-block effect
+    </div>
+
+    <!-- After using this style, my element is inline element -->
+    <!-- If style is not apply, it is behave like a block element -->
+    <!-- The height is added in div element -->
+    <!-- Images also add as inline element, we keep inline and control the size -->
+
+    <p style="display: inline-block; height: 100px; border: 1px solid rgb(246, 237, 246)">
+      This is paragraph two.
+    </p>
+    <!-- There is so much space bcz we added height in div tag -->
+  </body>
+</html>
